@@ -1,0 +1,8 @@
+chromadb
+pypdf
+pandas
+python-dotenv
+SQLAlchemy
+psycopg[binary]
+rank_bm25
+matplotlib

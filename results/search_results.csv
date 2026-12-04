@@ -1,0 +1,11 @@
+Question,Expected Source,BM25 Hit,Vector Hit,Hybrid Hit
+What is the annual leave policy?,leave_policy.pdf,Y,Y,Y
+What is the work from home policy?,work_from_home_policy.pdf,Y,Y,Y
+Explain employee code of conduct.,employee_code_of_conduct.pdf,Y,Y,Y
+How many casual leave days are provided?,leave_policy.pdf,Y,Y,Y
+What is the sick leave entitlement?,leave_policy.pdf,Y,Y,Y
+Who approves work from home requests?,work_from_home_policy.pdf,Y,Y,Y
+How should employees protect confidential information?,employee_code_of_conduct.pdf,Y,Y,Y
+What are the requirements for remote employees?,work_from_home_policy.pdf,Y,Y,Y
+What behavior is prohibited in the company?,employee_code_of_conduct.pdf,Y,Y,Y
+How should planned leave be coordinated?,leave_policy.pdf,Y,Y,Y
